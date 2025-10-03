@@ -1,1 +1,2 @@
 # COMPARE-TWO-LINKED-LIST
+In addition to defining a PrintSinglyLinkedList method to output the list with separators, this code provides a simple singly linked list with node and list classes for efficiently storing and appending integers. When two lists are traversed side by side, the basic CompareLists function compares the data of each node and makes sure both end at the same time, returning true only if they are identical.
